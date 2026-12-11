@@ -3,4 +3,6 @@ IFCT0026 ADMINISTRACION DE SISTEMAS LINUX RED HAT – RHCSA
 
 
 procesos<br>
-servicios
+servicios<br>
+puertos<br>
+conexion de maquina<br>
