@@ -7,5 +7,5 @@ servicios<br>
 puertos<br>
 conexion de maquina<br>
 samba<br>
-      creacion de usuario<br>
-      creacion de grupos de acceso samba<br>
+      <p>creacion de usuario<br></p>
+      <p>creacion de grupos de acceso samba<br></p>
