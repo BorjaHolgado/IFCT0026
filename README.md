@@ -6,3 +6,4 @@ procesos<br>
 servicios<br>
 puertos<br>
 conexion de maquina<br>
+samba<br>
